@@ -1,0 +1,72 @@
+{
+    "site": {
+        "name": "ModuloHaus",
+        "default_locale": "pl"
+    },
+    "templates": {
+        "homepage": {
+            "label": "Strona główna",
+            "fields": {
+                "hero_eyebrow":     { "type": "text",     "label": "Hero: eyebrow (mała etykieta)" },
+                "hero_headline":    { "type": "text",     "label": "Hero: nagłówek (użyj _kursywa_ do wyróżnienia)", "required": true },
+                "hero_subtitle":    { "type": "textarea", "label": "Hero: podtytuł" },
+                "hero_image":       { "type": "image",    "label": "Hero: zdjęcie/render" },
+                "cta_text":         { "type": "text",     "label": "Hero CTA: tekst" },
+                "cta_url":          { "type": "url",      "label": "Hero CTA: link" },
+                "stats": {
+                    "type": "list",
+                    "label": "Statystyki (najlepiej 4)",
+                    "item_label_field": "label",
+                    "fields": {
+                        "value": { "type": "text", "label": "Wartość (np. 250+, 100%, 25 lat)" },
+                        "label": { "type": "text", "label": "Etykieta" }
+                    }
+                },
+                "projects_eyebrow": { "type": "text",     "label": "Sekcja projektów: eyebrow" },
+                "projects_heading": { "type": "text",     "label": "Sekcja projektów: nagłówek" },
+                "projects_intro":   { "type": "textarea", "label": "Sekcja projektów: opis" },
+                "projects": {
+                    "type": "list",
+                    "label": "Realizacje / projekty",
+                    "item_label_field": "name",
+                    "fields": {
+                        "name":        { "type": "text",     "label": "Nazwa modułu", "required": true },
+                        "description": { "type": "textarea", "label": "Krótki opis" },
+                        "image":       { "type": "image",    "label": "Zdjęcie" },
+                        "area":        { "type": "text",     "label": "Powierzchnia (np. 80 m²)" },
+                        "price_from":  { "type": "text",     "label": "Cena od (np. od 380 000 zł)" }
+                    }
+                },
+                "process_eyebrow":  { "type": "text",     "label": "Proces: eyebrow" },
+                "process_heading":  { "type": "text",     "label": "Proces: nagłówek" },
+                "process_intro":    { "type": "textarea", "label": "Proces: opis" },
+                "process": {
+                    "type": "list",
+                    "label": "Etapy procesu",
+                    "item_label_field": "title",
+                    "fields": {
+                        "title":       { "type": "text",     "label": "Tytuł kroku" },
+                        "description": { "type": "textarea", "label": "Opis" }
+                    }
+                },
+                "about_eyebrow":    { "type": "text",     "label": "O nas: eyebrow" },
+                "about_heading":    { "type": "text",     "label": "O nas: nagłówek" },
+                "about_body":       { "type": "richtext", "label": "O nas: treść" },
+                "meta_title":       { "type": "text",     "label": "SEO: Tytuł" },
+                "meta_description": { "type": "textarea", "label": "SEO: Opis" }
+            }
+        },
+        "subpage": {
+            "label": "Podstrona",
+            "fields": {
+                "title":            { "type": "text",     "label": "Tytuł", "required": true },
+                "intro":            { "type": "textarea", "label": "Wstęp" },
+                "hero_image":       { "type": "image",    "label": "Zdjęcie nagłówka" },
+                "body":             { "type": "richtext", "label": "Treść" },
+                "meta_title":       { "type": "text",     "label": "SEO: Tytuł" },
+                "meta_description": { "type": "textarea", "label": "SEO: Opis" }
+            }
+        }
+    },
+    "user_addable_templates": ["subpage"]
+}

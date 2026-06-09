@@ -1,0 +1,8 @@
+{
+    "title": "Kontakt",
+    "intro": "Bezpłatna konsultacja, przykładowe dane kontaktowe — edytuj w panelu admina.",
+    "hero_image": "",
+    "body": "<h2>Biuro projektowe</h2><p>ul. Przykładowa 100<br>00-000 Miasto Demo</p><p><strong>Telefon:</strong> <a href=\"tel:+48000000000\">+48 000 000 000</a><br><strong>E-mail:</strong> <a href=\"mailto:kontakt@example.com\">kontakt@example.com</a></p><h2>Hala produkcyjna</h2><p>ul. Przykładowa 200<br>00-000 Miasto Demo</p><p>Wizyty po wcześniejszym umówieniu.</p><h2>Godziny otwarcia</h2><ul><li>Pon-Pt: 8:00 — 18:00</li><li>Sobota: 9:00 — 14:00</li><li>Niedziela: zamknięte</li></ul><h2>Bezpłatna wycena</h2><p>Wypełnij formularz lub zadzwoń. W 48 godzin otrzymasz wstępną wycenę.</p>",
+    "meta_title": "Kontakt — Acme ModularHomes",
+    "meta_description": "ul. Przykładowa 100, 00-000 Miasto Demo. Bezpłatna konsultacja."
+}

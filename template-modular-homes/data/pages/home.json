@@ -1,0 +1,81 @@
+{
+    "hero_eyebrow": "Domy modułowe nowej generacji",
+    "hero_headline": "Twój dom. _Gotowy w 90 dni._",
+    "hero_subtitle": "Demo template — przykładowy producent domów modułowych. Wszystkie dane są fikcyjne.",
+    "hero_image": "/uploads/placeholder-hero.webp",
+    "cta_text": "Skonfiguruj swój dom",
+    "cta_url": "/kontakt",
+    "stats": [
+        {
+            "value": "250+",
+            "label": "Domów oddanych"
+        },
+        {
+            "value": "90",
+            "label": "Dni do wprowadzenia"
+        },
+        {
+            "value": "100%",
+            "label": "Energooszczędne"
+        },
+        {
+            "value": "25 lat",
+            "label": "Gwarancji konstrukcji"
+        }
+    ],
+    "projects_eyebrow": "Modele",
+    "projects_heading": "Trzy moduły. Nieograniczone możliwości.",
+    "projects_intro": "Wybierz wielkość, dopasuj wykończenie, dorzuć dodatkowe moduły.",
+    "projects": [
+        {
+            "name": "Modul-S 80",
+            "description": "Kompaktowy domek mieszkalny dla 2-3 osób. Idealny jako dom letniskowy lub starter home.",
+            "image": "/uploads/placeholder-modul-s.jpg",
+            "area": "80 m²",
+            "price_from": "od 380 000 zł"
+        },
+        {
+            "name": "Modul-M 120",
+            "description": "Rodzinny dom dla 3-4 osób. Otwarta strefa dzienna, 2 sypialnie, łazienka i kotłownia.",
+            "image": "/uploads/placeholder-modul-m.jpg",
+            "area": "120 m²",
+            "price_from": "od 480 000 zł"
+        },
+        {
+            "name": "Modul-L 180",
+            "description": "Przestronna willa modułowa z możliwością rozbudowy o moduły dodatkowe (garaż, gabinet).",
+            "image": "/uploads/placeholder-modul-l.webp",
+            "area": "180 m²",
+            "price_from": "od 680 000 zł"
+        }
+    ],
+    "process_eyebrow": "Proces",
+    "process_heading": "Od projektu do kluczy.",
+    "process": [
+        {
+            "title": "Konsultacja",
+            "description": "Bezpłatna konsultacja, dobór modelu, wstępna wycena. Czas: 1-2 tygodnie."
+        },
+        {
+            "title": "Projekt",
+            "description": "Indywidualne dopasowanie, pozwolenia, planowanie wykończenia. Czas: 4-6 tygodni."
+        },
+        {
+            "title": "Prefabrykacja",
+            "description": "Produkcja modułów w hali fabrycznej. Czas: 6-8 tygodni."
+        },
+        {
+            "title": "Montaż",
+            "description": "Posadowienie na fundamencie, połączenie modułów, podpięcie mediów. Czas: 5-7 dni."
+        },
+        {
+            "title": "Odbiór",
+            "description": "Końcowa kontrola, instruktaż, przekazanie kluczy. Gwarancja 25 lat."
+        }
+    ],
+    "about_eyebrow": "O Acme ModularHomes",
+    "about_heading": "Nowoczesna technologia. Lokalne wykonanie.",
+    "about_body": "<p>Przykładowy producent domów modułowych. Treść marketingowa do edycji w panelu admina. Wszystkie informacje są fikcyjne.</p><p>Nasze domy charakteryzują się wysoką klasą energetyczną (A+), trwałością konstrukcji oraz krótkim czasem realizacji.</p>",
+    "meta_title": "Acme ModularHomes — przykładowe domy modułowe",
+    "meta_description": "Szablon demonstracyjny silnika engine. Treść do edycji w panelu admina."
+}

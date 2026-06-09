@@ -1,0 +1,8 @@
+{
+    "title": "Kontakt",
+    "intro": "Skontaktuj się z nami — przykładowe dane kontaktowe, edytuj w panelu admina.",
+    "body": "<h2>Adres</h2><p>Acme Dental<br>ul. Przykładowa 1<br>00-000 Miasto Demo</p><h2>Telefon</h2><p><strong><a href=\"tel:+48000000000\">+48 000 000 000</a></strong></p><h2>E-mail</h2><p><a href=\"mailto:kontakt@example.com\">kontakt@example.com</a></p><h2>Godziny otwarcia</h2><ul><li>Poniedziałek — Piątek: 9:00 — 19:00</li><li>Sobota: 10:00 — 14:00</li><li>Niedziela: zamknięte</li></ul><h2>Jak dojechać</h2><p>Sekcja z opisem dojazdu — wprowadź w panelu administracyjnym.</p>",
+    "hero_image": "",
+    "meta_title": "Kontakt — Acme Dental",
+    "meta_description": "Adres, telefon, godziny otwarcia — dane fikcyjne, edytuj w panelu admina."
+}

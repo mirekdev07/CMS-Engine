@@ -1,0 +1,10 @@
+{
+    "title": "Kontakt",
+    "intro": "Acme Hair Studio — wpadnij na kawę i konsultację. Dane fikcyjne.",
+    "hero_image": "/uploads/placeholder-style-4.webp",
+    "body": "<h2>Adres</h2><p>ul. Przykładowa 10<br>00-000 Miasto Demo</p><h2>Kontakt</h2><p><strong>Telefon:</strong> <a href=\"tel:+48000000000\">+48 000 000 000</a><br><strong>E-mail:</strong> <a href=\"mailto:kontakt@example.com\">kontakt@example.com</a><br><strong>Instagram:</strong> <a href=\"https://instagram.com/example\" target=\"_blank\" rel=\"noopener\">@example</a></p><h2>Godziny otwarcia</h2><ul><li>Poniedziałek — Piątek: 9:00 — 19:00</li><li>Sobota: 9:00 — 15:00</li><li>Niedziela: zamknięte</li></ul><h2>Jak dojechać</h2><p>Sekcja z opisem dojazdu — edytuj w panelu admina.</p>",
+    "show_booking_form": "",
+    "embed_url": "",
+    "meta_title": "Kontakt — Acme Hair Studio",
+    "meta_description": "ul. Przykładowa 10, 00-000 Miasto. Telefon, godziny otwarcia."
+}

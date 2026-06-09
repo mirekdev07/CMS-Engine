@@ -1,0 +1,8 @@
+{
+    "title": "Realizacje",
+    "intro": "Przykładowe realizacje. Treść i zdjęcia do uzupełnienia w panelu admina.",
+    "hero_image": "/uploads/placeholder-realizacje.webp",
+    "body": "<h2>Wybrane projekty</h2><p>To jest miejsce na galerię realizacji. Każdy projekt — krótki opis, lokalizacja (anonimowa), kluczowe parametry techniczne, zdjęcia.</p><h3>Przykład: Modul-M 120 — Mazury</h3><p>Dom rodzinny, 120 m², klasa energetyczna A+. Czas realizacji: 90 dni od podpisania umowy.</p><h3>Przykład: Modul-L 180 — Podhale</h3><p>Willa modułowa z rozszerzeniem o moduł garażowy. 180 m² + 40 m² garażu.</p><h3>Przykład: Modul-S 80 — Kaszuby</h3><p>Dom letniskowy nad jeziorem. Pełnoroczna izolacja, możliwość wynajmu turystycznego.</p>",
+    "meta_title": "Realizacje — Acme ModularHomes",
+    "meta_description": "Przykładowe realizacje domów modułowych. Galeria do edycji w panelu admina."
+}

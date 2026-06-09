@@ -1,0 +1,26 @@
+[
+    {
+        "slug": "home",
+        "template": "homepage",
+        "label": "Strona główna",
+        "deletable": false
+    },
+    {
+        "slug": "o-nas",
+        "template": "subpage",
+        "label": "O nas",
+        "deletable": false
+    },
+    {
+        "slug": "realizacje",
+        "template": "subpage",
+        "label": "Realizacje",
+        "deletable": false
+    },
+    {
+        "slug": "kontakt",
+        "template": "subpage",
+        "label": "Kontakt",
+        "deletable": false
+    }
+]

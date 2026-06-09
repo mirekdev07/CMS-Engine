@@ -1,0 +1,8 @@
+{
+    "title": "O Acme ModularHomes",
+    "intro": "Przykładowa firma — wszystkie dane są fikcyjne. Edytuj treść w panelu admina.",
+    "hero_image": "/uploads/placeholder-modul-l.webp",
+    "body": "<h2>Nasza historia</h2><p>Acme ModularHomes to przykładowa firma demo. Tu wpisz prawdziwą historię firmy.</p><h2>Hala produkcyjna</h2><p>Sekcja opisująca infrastrukturę — fabryka, zespół, technologia. Treść edytowalna.</p><h2>Certyfikaty i normy</h2><ul><li>Klasa energetyczna A+</li><li>Konstrukcja zgodna z normami</li><li>Certyfikat CE</li><li>Audyt jakości</li></ul><h2>Filozofia</h2><blockquote>Dom to system — z powtarzalnych, dopracowanych komponentów składamy unikatowe realizacje.</blockquote>",
+    "meta_title": "O nas — Acme ModularHomes",
+    "meta_description": "Przykładowa strona O nas. Treść do edycji w panelu administracyjnym."
+}

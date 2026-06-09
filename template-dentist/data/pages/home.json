@@ -1,0 +1,32 @@
+{
+    "hero_headline": "Stomatologia estetyczna dla całej rodziny",
+    "hero_subtitle": "Demo template — przykładowy gabinet stomatologiczny. Wszystkie dane są fikcyjne.",
+    "hero_image": "/uploads/placeholder-hero.jpg",
+    "cta_text": "Umów wizytę",
+    "cta_url": "/kontakt",
+    "body": "<p>To jest przykładowa treść strony głównej szablonu <strong>dentist</strong>. Treść można dowolnie edytować w panelu administracyjnym.</p><p>Pełen zakres usług dla dzieci i dorosłych — od profilaktyki, przez leczenie zachowawcze, po implantologię i ortodoncję.</p>",
+    "services": [
+        {
+            "name": "Wybielanie zębów",
+            "description": "Przykładowy opis usługi. Wybielanie laserowe z gwarancją trwałego efektu.",
+            "icon": ""
+        },
+        {
+            "name": "Implanty zębowe",
+            "description": "Przykładowy opis usługi. Pełna konsultacja i planowanie 3D.",
+            "icon": ""
+        },
+        {
+            "name": "Ortodoncja",
+            "description": "Przykładowy opis usługi. Aparaty stałe i przezroczyste nakładki.",
+            "icon": ""
+        },
+        {
+            "name": "Stomatologia dziecięca",
+            "description": "Przykładowy opis usługi. Przyjazna atmosfera dla najmłodszych pacjentów.",
+            "icon": ""
+        }
+    ],
+    "meta_title": "Acme Dental — przykładowy gabinet stomatologiczny",
+    "meta_description": "Szablon demonstracyjny silnika engine. Treść do edycji w panelu admina."
+}

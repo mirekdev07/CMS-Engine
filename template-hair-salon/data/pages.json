@@ -1,0 +1,32 @@
+[
+    {
+        "slug": "home",
+        "template": "homepage",
+        "label": "Strona główna",
+        "deletable": false
+    },
+    {
+        "slug": "uslugi",
+        "template": "subpage",
+        "label": "Usługi",
+        "deletable": false
+    },
+    {
+        "slug": "cennik",
+        "template": "subpage",
+        "label": "Cennik",
+        "deletable": false
+    },
+    {
+        "slug": "rezerwacja",
+        "template": "subpage",
+        "label": "Rezerwacja",
+        "deletable": false
+    },
+    {
+        "slug": "kontakt",
+        "template": "subpage",
+        "label": "Kontakt",
+        "deletable": false
+    }
+]

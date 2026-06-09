@@ -1,0 +1,61 @@
+{
+    "title": "Cennik",
+    "intro": "Ceny orientacyjne. Finalna kwota ustalana po konsultacji — zależy od długości i kondycji włosów.",
+    "hero_image": "/uploads/placeholder-style-2.webp",
+    "body": "<p>Wszystkie ceny zawierają <strong>mycie, odżywkę i suszenie</strong> chyba że zaznaczono inaczej.</p><p>Pierwsza wizyta? <a href=\"/rezerwacja\">Zarezerwuj online</a> — zapytamy o długość włosów i preferencje.</p>",
+    "pricing": [
+        {
+            "name": "Strzyżenie damskie",
+            "duration": "45-60 min",
+            "price": "od 120 zł"
+        },
+        {
+            "name": "Strzyżenie męskie",
+            "duration": "30-40 min",
+            "price": "od 70 zł"
+        },
+        {
+            "name": "Strzyżenie dziecięce",
+            "duration": "30 min",
+            "price": "od 60 zł"
+        },
+        {
+            "name": "Modelowanie / suszenie",
+            "duration": "30 min",
+            "price": "od 60 zł"
+        },
+        {
+            "name": "Koloryzacja jednolita",
+            "duration": "90 min",
+            "price": "od 200 zł"
+        },
+        {
+            "name": "Refleksy / pasemka",
+            "duration": "120 min",
+            "price": "od 280 zł"
+        },
+        {
+            "name": "Balayage / ombre",
+            "duration": "180 min",
+            "price": "od 380 zł"
+        },
+        {
+            "name": "Tonowanie",
+            "duration": "30 min",
+            "price": "od 90 zł"
+        },
+        {
+            "name": "Regeneracja (3-step)",
+            "duration": "60 min",
+            "price": "180 zł"
+        },
+        {
+            "name": "Upięcie ślubne (próbne + dzień ślubu)",
+            "duration": "2 × 60 min",
+            "price": "450 zł"
+        }
+    ],
+    "show_booking_form": "",
+    "meta_title": "Cennik — Acme Hair Studio",
+    "meta_description": "Ceny strzyżeń, koloryzacji, regeneracji i upięć ślubnych. Dane fikcyjne, edytuj w panelu admina."
+}

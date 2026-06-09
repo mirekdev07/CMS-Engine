@@ -1,0 +1,21 @@
+# admin/.htaccess
+<FilesMatch "\.(php)$">
+    Require all granted
+</FilesMatch>
+
+# Disable browser caching for admin (PHP pages + their assets) — dev-friendly
+<IfModule mod_headers.c>
+    Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+</IfModule>
+
+# Pretty URLs: /admin/dashboard → dashboard.php, /admin/api/save → api/save.php
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^api/([a-z][a-z0-9-]*)/?$ api/$1.php [L,QSA]
+RewriteRule ^([a-z][a-z0-9-]*)/?$ $1.php [L,QSA]

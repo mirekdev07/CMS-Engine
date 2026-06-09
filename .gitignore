@@ -1,0 +1,28 @@
+# --- Runtime / lokalne ---
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Sekrety / konfiguracja lokalna ---
+admin/config.php
+!admin/config.example.php
+
+# --- Treść użytkownika (uzupełniana w panelu po wdrożeniu) ---
+admin/data/
+
+# --- Uploady ---
+uploads/
+!uploads/.gitkeep
+
+# --- IDE / edytory ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Composer (jeśli używasz) ---
+# vendor/   # zakomentowane bo htmlpurifier jest dostarczany w repo
+
+# --- Buildy ---
+build/
+dist/

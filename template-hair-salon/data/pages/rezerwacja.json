@@ -1,0 +1,9 @@
+{
+    "title": "Rezerwacja wizyty",
+    "intro": "Wypełnij formularz — odpiszemy w ciągu 24 godzin z propozycją terminu.",
+    "hero_image": "/uploads/placeholder-style-3.webp",
+    "body": "<h2>Jak działa rezerwacja</h2><p><strong>1. Wypełnij formularz</strong> poniżej. Wybierz interesującą Cię usługę i preferowany termin.</p><p><strong>2. Otrzymasz odpowiedź</strong> z propozycją konkretnego dnia i godziny w ciągu maksymalnie 24h.</p><p><strong>3. Potwierdź termin</strong> — i już, czekamy na Ciebie w studiu.</p><h2>Wolisz zadzwonić?</h2><p>Telefon: <a href=\"tel:+48000000000\">+48 000 000 000</a><br>Pon-Pt 9:00-19:00, Sobota 9:00-15:00.</p>",
+    "show_booking_form": "tak",
+    "meta_title": "Rezerwacja wizyty — Acme Hair Studio",
+    "meta_description": "Zarezerwuj wizytę online lub telefonicznie. Odpowiedź w 24h."
+}

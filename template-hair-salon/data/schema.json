@@ -1,0 +1,97 @@
+{
+    "site": {
+        "name": "Studio Fryzur Aneta Proć",
+        "default_locale": "pl"
+    },
+    "templates": {
+        "homepage": {
+            "label": "Strona główna",
+            "fields": {
+                "hero_eyebrow":     { "type": "text",     "label": "Hero: eyebrow (mała etykieta)" },
+                "hero_headline":    { "type": "text",     "label": "Hero: nagłówek (użyj _kursywa_ do wyróżnienia)", "required": true },
+                "hero_subtitle":    { "type": "textarea", "label": "Hero: podtytuł" },
+                "hero_image":       { "type": "image",    "label": "Hero: zdjęcie" },
+                "cta_text":         { "type": "text",     "label": "Hero CTA: tekst" },
+                "cta_url":          { "type": "url",      "label": "Hero CTA: link" },
+
+                "about_eyebrow":    { "type": "text",     "label": "O nas: eyebrow" },
+                "about_heading":    { "type": "text",     "label": "O nas: nagłówek" },
+                "about_body":       { "type": "richtext", "label": "O nas: treść" },
+                "about_image":      { "type": "image",    "label": "O nas: zdjęcie" },
+
+                "services_eyebrow": { "type": "text",     "label": "Usługi: eyebrow" },
+                "services_heading": { "type": "text",     "label": "Usługi: nagłówek" },
+                "services_intro":   { "type": "textarea", "label": "Usługi: opis" },
+                "services": {
+                    "type": "list",
+                    "label": "Lista usług (kafelków)",
+                    "item_label_field": "name",
+                    "fields": {
+                        "name":        { "type": "text",     "label": "Nazwa usługi", "required": true },
+                        "description": { "type": "textarea", "label": "Krótki opis" },
+                        "icon_letter": { "type": "text",     "label": "Litera ikony (np. S)" }
+                    }
+                },
+
+                "gallery_eyebrow": { "type": "text",     "label": "Galeria: eyebrow" },
+                "gallery_heading": { "type": "text",     "label": "Galeria: nagłówek" },
+                "gallery_intro":   { "type": "textarea", "label": "Galeria: opis" },
+                "gallery": {
+                    "type": "list",
+                    "label": "Galeria zdjęć",
+                    "item_label_field": "caption",
+                    "fields": {
+                        "image":   { "type": "image", "label": "Zdjęcie", "required": true },
+                        "caption": { "type": "text",  "label": "Podpis (alt + tooltip)" }
+                    }
+                },
+
+                "testimonials_heading": { "type": "text", "label": "Opinie: nagłówek" },
+                "testimonials": {
+                    "type": "list",
+                    "label": "Opinie klientek",
+                    "item_label_field": "author",
+                    "fields": {
+                        "quote":  { "type": "textarea", "label": "Treść opinii", "required": true },
+                        "author": { "type": "text",     "label": "Autor (np. Anna K.)" }
+                    }
+                },
+
+                "cta_banner_heading": { "type": "text", "label": "CTA banner: nagłówek" },
+                "cta_banner_text":    { "type": "textarea", "label": "CTA banner: krótki tekst" },
+                "cta_banner_btn":     { "type": "text", "label": "CTA banner: przycisk" },
+                "cta_banner_url":     { "type": "url",  "label": "CTA banner: link" },
+
+                "meta_title":       { "type": "text",     "label": "SEO: Tytuł" },
+                "meta_description": { "type": "textarea", "label": "SEO: Opis" }
+            }
+        },
+        "subpage": {
+            "label": "Podstrona",
+            "fields": {
+                "title":             { "type": "text",     "label": "Tytuł", "required": true },
+                "intro":             { "type": "textarea", "label": "Wstęp" },
+                "hero_image":        { "type": "image",    "label": "Zdjęcie nagłówka" },
+                "body":              { "type": "richtext", "label": "Treść" },
+
+                "pricing":           {
+                    "type": "list",
+                    "label": "Tabela cen (opcjonalna — wypełnij na stronie cennika)",
+                    "item_label_field": "name",
+                    "fields": {
+                        "name":     { "type": "text", "label": "Nazwa usługi" },
+                        "duration": { "type": "text", "label": "Czas trwania (np. 60 min)" },
+                        "price":    { "type": "text", "label": "Cena (np. 150 zł)" }
+                    }
+                },
+
+                "show_booking_form": { "type": "text",     "label": "Pokaż formularz rezerwacji?", "help": "Wpisz 'tak' żeby pod treścią pojawił się formularz." },
+                "embed_url":         { "type": "embed",    "label": "Embed (Mapa Google na kontakt)" },
+
+                "meta_title":        { "type": "text",     "label": "SEO: Tytuł" },
+                "meta_description":  { "type": "textarea", "label": "SEO: Opis" }
+            }
+        }
+    },
+    "user_addable_templates": ["subpage"]
+}

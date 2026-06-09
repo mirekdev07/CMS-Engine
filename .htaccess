@@ -1,0 +1,13 @@
+# Public site rewrites
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteRule ^(admin|uploads)(/.*)?$ - [L]
+
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^robots\.txt$ robots.php [L]
+
+RewriteRule ^([a-z0-9-]+)/?$ page.php?slug=$1 [L,QSA]

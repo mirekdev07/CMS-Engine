@@ -1,0 +1,43 @@
+{
+    "site": {
+        "name": "Klinika Dr Kowalski",
+        "default_locale": "pl"
+    },
+    "templates": {
+        "homepage": {
+            "label": "Strona główna",
+            "fields": {
+                "hero_headline":  { "type": "text",     "label": "Nagłówek hero",     "required": true },
+                "hero_subtitle":  { "type": "textarea", "label": "Podtytuł" },
+                "hero_image":     { "type": "image",    "label": "Zdjęcie hero" },
+                "cta_text":       { "type": "text",     "label": "Tekst przycisku CTA" },
+                "cta_url":        { "type": "url",      "label": "Link przycisku CTA" },
+                "body":           { "type": "richtext", "label": "Sekcja o nas (treść formatowana)" },
+                "services": {
+                    "type": "list",
+                    "label": "Lista usług",
+                    "item_label_field": "name",
+                    "fields": {
+                        "name":        { "type": "text",     "label": "Nazwa usługi", "required": true },
+                        "description": { "type": "textarea", "label": "Krótki opis" },
+                        "icon":        { "type": "image",    "label": "Ikona / zdjęcie" }
+                    }
+                },
+                "meta_title":       { "type": "text",     "label": "SEO: Tytuł w wyszukiwarce (max ~60 znaków)", "help": "Pojawia się w zakładce przeglądarki i wynikach Google. Pusty = nazwa strony." },
+                "meta_description": { "type": "textarea", "label": "SEO: Opis w wyszukiwarce (max ~160 znaków)", "help": "Krótki opis pokazywany w wynikach Google pod tytułem." }
+            }
+        },
+        "subpage": {
+            "label": "Podstrona",
+            "fields": {
+                "title":            { "type": "text",     "label": "Tytuł strony", "required": true },
+                "intro":            { "type": "textarea", "label": "Wstęp" },
+                "body":             { "type": "richtext", "label": "Treść główna" },
+                "hero_image":       { "type": "image",    "label": "Zdjęcie nagłówka" },
+                "meta_title":       { "type": "text",     "label": "SEO: Tytuł w wyszukiwarce (max ~60 znaków)", "help": "Pusty = tytuł strony." },
+                "meta_description": { "type": "textarea", "label": "SEO: Opis w wyszukiwarce (max ~160 znaków)" }
+            }
+        }
+    },
+    "user_addable_templates": ["subpage"]
+}

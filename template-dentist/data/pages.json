@@ -1,0 +1,29 @@
+[
+    {
+        "slug": "home",
+        "template": "homepage",
+        "label": "Strona główna",
+        "deletable": false,
+        "modified_at": 1700000000
+    },
+    {
+        "slug": "about",
+        "template": "subpage",
+        "label": "O nas",
+        "deletable": false,
+        "hidden": false
+    },
+    {
+        "slug": "kontakt",
+        "template": "subpage",
+        "label": "Kontakt",
+        "deletable": false
+    },
+    {
+        "slug": "promocje",
+        "template": "subpage",
+        "label": "Promocje",
+        "deletable": true,
+        "modified_at": 1700000000
+    }
+]

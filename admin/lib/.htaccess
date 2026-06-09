@@ -1,0 +1,4 @@
+# admin/lib/.htaccess
+# Library files are loaded via require_once from PHP entry points.
+# Block all direct HTTP access.
+Require all denied

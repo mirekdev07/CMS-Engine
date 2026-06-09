@@ -1,0 +1,8 @@
+{
+    "title": "O nas",
+    "intro": "Acme Dental — przykładowy gabinet. Wszystkie informacje są fikcyjne i służą jedynie jako placeholdery.",
+    "body": "<p>Założycielem przykładowej kliniki jest <strong>dr Jan Demo</strong>, fikcyjny specjalista z 20-letnim stażem. To miejsce na rzeczywistą biografię — uzupełnij w panelu administracyjnym.</p><h2>Nasz zespół</h2><p>Lorem ipsum dolor sit amet. Sekcja opisująca zespół. Tu wpisz prawdziwe informacje o lekarzach i specjalistach.</p><h2>Nowoczesny sprzęt</h2><ul><li>Tomograf stożkowy (CBCT)</li><li>Laser stomatologiczny</li><li>Skaner wewnątrzustny iTero</li><li>Mikroskop endodontyczny</li></ul><h2>Filozofia</h2><blockquote>Zdrowy uśmiech to zdrowy człowiek. Stawiamy na profilaktykę i indywidualne podejście.</blockquote>",
+    "hero_image": "",
+    "meta_title": "O nas — Acme Dental",
+    "meta_description": "Przykładowa strona O nas. Treść do edycji w panelu administracyjnym."
+}

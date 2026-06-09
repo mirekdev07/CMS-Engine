@@ -1,0 +1,68 @@
+{
+    "hero_eyebrow": "Studio Fryzur",
+    "hero_headline": "Twoja fryzura. _Twoja historia._",
+    "hero_subtitle": "Demo template — przykładowe studio fryzur. Wszystkie dane są fikcyjne, edytuj w panelu admina.",
+    "hero_image": "/uploads/placeholder-hero.webp",
+    "cta_text": "Zarezerwuj wizytę",
+    "cta_url": "/rezerwacja",
+    "about_eyebrow": "O studiu",
+    "about_heading": "Włosy to nie tylko fryzura — to wyraz siebie.",
+    "about_body": "<p>Cześć, jestem <strong>Anna Demo</strong> (postać fikcyjna). To miejsce na prawdziwą historię stylistki — uzupełnij w panelu administracyjnym.</p><p>W moim studiu pracuję wyłącznie na sprawdzonych kosmetykach profesjonalnych: <em>Marka A</em>, <em>Marka B</em> i <em>Marka C</em>. Każda wizyta zaczyna się od konsultacji.</p>",
+    "about_image": "/uploads/placeholder-about.webp",
+    "services_eyebrow": "Co oferuję",
+    "services_heading": "Pełen zakres usług fryzjerskich.",
+    "services_intro": "Od klasycznego strzyżenia, przez zaawansowaną koloryzację, po regenerację i stylizacje okazjonalne.",
+    "services": [
+        {
+            "name": "Strzyżenie",
+            "description": "Damskie, męskie i dziecięce. Konsultacja kształtu twarzy w cenie.",
+            "icon_letter": "S"
+        },
+        {
+            "name": "Koloryzacja",
+            "description": "Pełna paleta technik: balayage, ombre, sombre, foliowanie, refleksy.",
+            "icon_letter": "K"
+        },
+        {
+            "name": "Regeneracja",
+            "description": "Profesjonalny zabieg odbudowujący strukturę włosa od wewnątrz.",
+            "icon_letter": "R"
+        },
+        {
+            "name": "Upięcia ślubne",
+            "description": "Stylizacje na śluby, wesela i sesje zdjęciowe. Próbne układanie wcześniej.",
+            "icon_letter": "U"
+        }
+    ],
+    "gallery_eyebrow": "Realizacje",
+    "gallery_heading": "Inspiracje z mojego studia.",
+    "gallery_intro": "Wybór z ostatnich miesięcy. Każda fryzura — historia jednej klientki.",
+    "gallery": [
+        {
+            "image": "/uploads/placeholder-style-1.webp",
+            "caption": "Balayage w odcieniach miodu"
+        },
+        {
+            "image": "/uploads/placeholder-style-2.webp",
+            "caption": "Klasyczny bob"
+        },
+        {
+            "image": "/uploads/placeholder-style-3.webp",
+            "caption": "Ciepłe blondy"
+        },
+        {
+            "image": "/uploads/placeholder-style-4.webp",
+            "caption": "Stylizacja ślubna"
+        },
+        {
+            "image": "/uploads/placeholder-style-5.webp",
+            "caption": "Koloryzacja jednolita"
+        },
+        {
+            "image": "/uploads/placeholder-style-6.webp",
+            "caption": "Cięcie warstwowe"
+        }
+    ],
+    "meta_title": "Acme Hair Studio — przykładowe studio fryzur",
+    "meta_description": "Szablon demonstracyjny silnika engine. Treść do edycji w panelu admina."
+}
