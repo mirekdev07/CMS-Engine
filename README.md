@@ -156,4 +156,6 @@ Inside a template you get a `$page` array with field values — output them via 
 
 ## License
 
-MIT. HTMLPurifier (`admin/vendor/htmlpurifier/`) — LGPL 2.1.
+**MIT** — see [LICENSE](./LICENSE). Free to use, modify, and distribute, including commercially.
+
+> HTMLPurifier (`admin/vendor/htmlpurifier/`) is bundled separately under LGPL 2.1.
