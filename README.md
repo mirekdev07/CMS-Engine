@@ -1,6 +1,6 @@
-# engine — lekki silnik CMS oparty na plikach JSON
+# engine — lightweight JSON-based CMS
 
-Minimalistyczny silnik stron internetowych w **PHP**, bez bazy danych. Treść stron jest przechowywana w plikach JSON, a panel administracyjny pozwala edytować zawartość bez znajomości kodu. Dołączone są **3 gotowe szablony branżowe** (gabinet stomatologiczny, salon fryzjerski, producent domów modułowych).
+A minimalist **PHP** website engine with no database. Page content is stored in JSON files, and an admin panel lets you edit content without touching code. Ships with **3 ready-to-use industry templates** (dental clinic, hair salon, modular home manufacturer).
 
 ![PHP](https://img.shields.io/badge/PHP-8.0+-777bb4?logo=php)
 ![No Database](https://img.shields.io/badge/Storage-JSON_files-orange)
@@ -9,151 +9,151 @@ Minimalistyczny silnik stron internetowych w **PHP**, bez bazy danych. Treść s
 
 ---
 
-## Filozofia
+## Philosophy
 
-- **Zero bazy danych** — wszystko trzyma się w `admin/data/` (JSON + uploady)
-- **Łatwy deploy** — wystarczy serwer LAMP/XAMPP, bez Composera, bez migracji
-- **Treść osobno od kodu** — szablony są HTML/PHP, dane to JSON, panel admina łączy jedno z drugim
-- **Hot-swap szablonu** — wybierasz template, kopiujesz `templates/` i `data/`, deployujesz
+- **No database** — everything lives in `admin/data/` (JSON + uploads)
+- **Easy deploy** — just a LAMP/XAMPP server, no Composer, no migrations
+- **Content separate from code** — templates are HTML/PHP, data is JSON, the admin panel glues them together
+- **Hot-swap templates** — pick a template, copy `templates/` and `data/`, deploy
 
 ---
 
-## Co jest w repo
+## What's in the repo
 
 ```
 engine/
-├── index.php             # Strona główna (ładuje data/pages/home.json + templates/homepage.php)
-├── page.php              # Routing podstron po slug
-├── sitemap.php           # Automatyczny sitemap.xml
+├── index.php             # Homepage (loads data/pages/home.json + templates/homepage.php)
+├── page.php              # Subpage routing by slug
+├── sitemap.php           # Auto-generated sitemap.xml
 ├── robots.php            # robots.txt
-├── style.css             # Style globalne
-├── animate.js            # Animacje on-scroll
-├── .htaccess             # Pretty URLs + reguły bezpieczeństwa
+├── style.css             # Global styles
+├── animate.js            # Scroll animations
+├── .htaccess             # Pretty URLs + security rules
 │
-├── admin/                # PANEL ADMINISTRACYJNY
-│   ├── setup.php         # Kreator pierwszego uruchomienia (hash hasła)
-│   ├── login.php         # Logowanie
-│   ├── dashboard.php     # Strona główna panelu
-│   ├── editor.php        # Edytor stron (formularz z polami wg schema.json)
-│   ├── media.php         # Menedżer uploadów
-│   ├── messages.php      # Wiadomości z formularzy kontaktowych
-│   ├── settings.php      # Ustawienia globalne
-│   ├── account.php       # Zmiana hasła administratora
-│   ├── config.example.php  # Wzór konfiguracji (skopiuj do config.php)
-│   ├── data/             # ⚠️ Dane runtime (gitignored)
-│   │   ├── pages.json    # Lista stron
-│   │   ├── schema.json   # Definicja pól dla edytora
-│   │   ├── pages/*.json  # Treść każdej strony
-│   │   └── settings.json # Ustawienia globalne
-│   ├── lib/              # Biblioteki (Engine.php, Auth, i18n, Upload, ...)
-│   └── vendor/htmlpurifier/  # Sanityzacja HTML wprowadzanego przez admina
+├── admin/                # ADMIN PANEL
+│   ├── setup.php         # First-run wizard (generates password hash)
+│   ├── login.php         # Login
+│   ├── dashboard.php     # Panel home
+│   ├── editor.php        # Page editor (form built from schema.json)
+│   ├── media.php         # Upload manager
+│   ├── messages.php      # Contact form submissions
+│   ├── settings.php      # Global settings
+│   ├── account.php       # Change admin password
+│   ├── config.example.php  # Config template (copy to config.php)
+│   ├── data/             # ⚠️ Runtime data (gitignored)
+│   │   ├── pages.json    # Page list
+│   │   ├── schema.json   # Editor field definitions
+│   │   ├── pages/*.json  # Per-page content
+│   │   └── settings.json # Global settings
+│   ├── lib/              # Libraries (Engine.php, Auth, i18n, Upload, ...)
+│   └── vendor/htmlpurifier/  # HTML sanitization for admin-entered content
 │
-├── templates/            # Szablony PHP renderujące strony
+├── templates/            # PHP templates that render pages
 │   ├── homepage.php
 │   ├── subpage.php
 │   └── 404.php
 │
-├── uploads/              # ⚠️ Uploady userów (gitignored)
+├── uploads/              # ⚠️ User uploads (gitignored)
 │
-├── template-dentist/       # SZABLON: gabinet stomatologiczny
-├── template-hair-salon/    # SZABLON: salon fryzjerski
-└── template-modular-homes/ # SZABLON: producent domów modułowych
+├── template-dentist/       # TEMPLATE: dental clinic
+├── template-hair-salon/    # TEMPLATE: hair salon
+└── template-modular-homes/ # TEMPLATE: modular home manufacturer
 ```
 
-> **Wszystkie dane w szablonach są fikcyjne** (Acme Dental, Acme Hair Studio, Acme ModularHomes). Adresy, telefony, e-maile to placeholdery (`+48 000 000 000`, `kontakt@example.com`). Wszystko zaprojektowane do edycji w panelu admina po wdrożeniu.
+> **All data in the templates is fictional** (Acme Dental, Acme Hair Studio, Acme ModularHomes). Addresses, phone numbers, and emails are placeholders (`+48 000 000 000`, `kontakt@example.com`). Everything is designed to be edited in the admin panel after deployment.
 
 ---
 
-## Szablony
+## Templates
 
-### `template-dentist/` — Gabinet stomatologiczny
-- Strona główna z sekcjami: hero, wprowadzenie, lista usług
-- Podstrony: O nas, Kontakt, Promocje
-- Pola edytowalne: hero, body (HTML), lista usług z opisami
+### `template-dentist/` — Dental clinic
+- Homepage with sections: hero, intro, service list
+- Subpages: About, Contact, Promotions
+- Editable fields: hero, body (HTML), service list with descriptions
 
-### `template-hair-salon/` — Salon fryzjerski
-- Hero + about + grid usług + galeria realizacji
-- Podstrony: Usługi, Cennik (tabela), Rezerwacja (z formularzem), Kontakt
-- Pola edytowalne: bogatszy schemat (eyebrows, headings, galleries, pricing)
+### `template-hair-salon/` — Hair salon
+- Hero + about + service grid + portfolio gallery
+- Subpages: Services, Pricing (table), Booking (with form), Contact
+- Editable fields: richer schema (eyebrows, headings, galleries, pricing)
 
-### `template-modular-homes/` — Producent domów modułowych
-- Hero + statystyki + grid modeli + proces (kroki) + about
-- Podstrony: O nas, Realizacje, Kontakt
-- Pola edytowalne: modele z parametrami (area, price_from), kroki procesu
+### `template-modular-homes/` — Modular home manufacturer
+- Hero + stats + model grid + process (steps) + about
+- Subpages: About, Projects, Contact
+- Editable fields: models with parameters (area, price_from), process steps
 
-Każdy szablon to **standalone** — ma własny `index.php`, `page.php`, `data/`, `templates/`, `style.css`.
+Each template is **standalone** — it has its own `index.php`, `page.php`, `data/`, `templates/`, and `style.css`.
 
 ---
 
 ## Quick start
 
 ```bash
-# 1. Sklonuj repo
-git clone https://github.com/<user>/engine.git
-cd engine
+# 1. Clone the repo
+git clone https://github.com/mirekdev07/CMS-Engine.git
+cd CMS-Engine
 
-# 2. Wybierz szablon i skopiuj jego dane na root (albo zostaw aktualny)
+# 2. Pick a template and copy its data to the root (or keep the current one)
 cp -r template-dentist/data admin/data
 cp -r template-dentist/templates ./templates
 cp template-dentist/style.css ./style.css
 cp template-dentist/animate.js ./animate.js
 
-# 3. Skonfiguruj panel admina
+# 3. Configure the admin panel
 cp admin/config.example.php admin/config.php
-# (edytuj admin_login w razie potrzeby)
+# (edit admin_login if you want)
 
-# 4. Wystaw na serwer Apache z mod_rewrite (XAMPP, LAMP, MAMP)
-# Z poziomu przeglądarki otwórz /admin/setup.php — wygeneruje hash hasła i wpisze do config.php
+# 4. Deploy to an Apache server with mod_rewrite (XAMPP, LAMP, MAMP)
+# Open /admin/setup.php in your browser — it generates the password hash and writes it to config.php
 
-# 5. Loguj się: /admin/login.php
+# 5. Log in at: /admin/login.php
 ```
 
-### Wymagania serwera
+### Server requirements
 
 - **PHP 8.0+**
-- **Apache** z `mod_rewrite` (lub równoważne reguły w nginx)
-- **Pisemny dostęp** do `admin/data/` i `uploads/`
+- **Apache** with `mod_rewrite` (or equivalent nginx rules)
+- **Write access** to `admin/data/` and `uploads/`
 - `ext-json`, `ext-mbstring`
 
 ---
 
-## Jak silnik łączy dane z szablonem
+## How the engine connects data with the template
 
 ```php
-// index.php / page.php — przykład
+// index.php / page.php — example
 require_once __DIR__ . '/admin/lib/Engine.php';
 $engine = new Engine(__DIR__ . '/admin/data');
 
-$page = $engine->loadPage('home');          // Wczytuje admin/data/pages/home.json
-$meta = $engine->getPageMeta('home');        // Lista pól z pages.json
-require __DIR__ . '/templates/homepage.php'; // Renderuje template
+$page = $engine->loadPage('home');          // Loads admin/data/pages/home.json
+$meta = $engine->getPageMeta('home');        // Field list from pages.json
+require __DIR__ . '/templates/homepage.php'; // Renders the template
 ```
 
-W szablonie masz tablicę `$page` z wartościami pól — wystawiasz je przez `htmlspecialchars()` (dla zwykłego tekstu) lub bezpośrednio (dla pól typu HTML, już zsanityzowanych przez HTMLPurifier po stronie admina).
+Inside a template you get a `$page` array with field values — output them via `htmlspecialchars()` (for plain text) or directly (for HTML fields, already sanitized by HTMLPurifier on the admin side).
 
 ---
 
-## Bezpieczeństwo
+## Security
 
-- **HTMLPurifier** w `admin/vendor/` sanityzuje wszystkie pola HTML przy zapisie
-- **`.htaccess`** blokuje bezpośredni dostęp do `admin/data/`, `admin/lib/`, `uploads/*.php`
-- **Hash hasła** generowany przez `password_hash()` (bcrypt) w kreatorze setup
-- **Sesje** z `session_timeout` w `config.php` (domyślnie 4h)
-- **Walidacja uploadów** — whitelist rozszerzeń (`allowed_image_ext`), limit MB (`max_upload_mb`)
-- Sekrety: `admin/config.php` w `.gitignore` — repo zawiera tylko `admin/config.example.php`
-
----
-
-## Roadmap / rozszerzenia
-
-- [ ] Wieloszablon: wybór szablonu z panelu zamiast kopiowania plików
-- [ ] Backup/restore `admin/data/` z panelu
-- [ ] Wieloletni cache renderingu (smart cache na podstawie mtime JSON-ów)
-- [ ] Eksport statycznego HTML (silnik jako SSG)
-- [ ] i18n stron (polski + angielski w jednym pliku JSON)
+- **HTMLPurifier** in `admin/vendor/` sanitizes every HTML field on save
+- **`.htaccess`** blocks direct access to `admin/data/`, `admin/lib/`, `uploads/*.php`
+- **Password hashing** via `password_hash()` (bcrypt) in the setup wizard
+- **Sessions** with `session_timeout` in `config.php` (default 4h)
+- **Upload validation** — extension whitelist (`allowed_image_ext`), size limit (`max_upload_mb`)
+- Secrets: `admin/config.php` is gitignored — the repo only contains `admin/config.example.php`
 
 ---
 
-## Licencja
+## Roadmap
+
+- [ ] Multi-template: pick a template from the panel instead of copying files
+- [ ] Backup/restore `admin/data/` from the panel
+- [ ] Smart render cache based on JSON mtime
+- [ ] Static HTML export (use the engine as an SSG)
+- [ ] Per-page i18n (English + Polish in one JSON file)
+
+---
+
+## License
 
 MIT. HTMLPurifier (`admin/vendor/htmlpurifier/`) — LGPL 2.1.
